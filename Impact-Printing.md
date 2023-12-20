@@ -14,4 +14,4 @@ Coralie Ming, Ammar Mirjan, Jesús Medina Ibáñez, Fabio Gramazio, and Matthias
 
 ## Suggested Reading
 Zotero Group: https://www.zotero.org/groups/5331350/bmade_robots <br>
-Zotero Library Folder: 'Impact Printing' 
+Zotero Library Folder: 'Impact Printing' https://www.zotero.org/groups/5331350/bmade_robots/collections/774GSN5J 
