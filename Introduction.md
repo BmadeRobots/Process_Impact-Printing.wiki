@@ -1,6 +1,8 @@
 ## Introduction
 Unlike 3d printing where continuous extrusion of material is dispensed through a nozzle, Impact Printing operates through the aggregation of discrete soft particles. In this process, the impact of these particles against a surface results in local compaction, leading to the formation of an interlocking bond between the soft particles.
 
+## Material
+
 ## Hardware Setup
 
 ## Software Setup
