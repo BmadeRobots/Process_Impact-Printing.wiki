@@ -13,5 +13,5 @@ Unlike 3d printing where continuous extrusion of material is dispensed through a
 Coralie Ming, Ammar Mirjan, Jesús Medina Ibáñez, Fabio Gramazio, and Matthias Kohler. Impact Printing. 3D Printing and Additive Manufacturing. Jun 2022.203-211. (https://doi.org/10.1089/3dp.2021.0068) <br>
 
 ## Suggested Reading
-Zotero Group: https://www.zotero.org/groups/5331350/bmade_robots
+Zotero Group: https://www.zotero.org/groups/5331350/bmade_robots <br>
 Zotero Library Folder: 'Impact Printing' 
